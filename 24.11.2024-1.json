@@ -1,0 +1,25 @@
+{
+    "name": "David Allen",
+    "age": 79,
+    "address": {
+        "street": "Morgan Wells",
+        "city": "New Michaelborough",
+        "state": "Iowa",
+        "zip": "06810"
+    },
+    "contact": {
+        "phone": "+1-606-770-6934",
+        "servicePhone": "800527627"
+    },
+    "birthday": "1946-05-05",
+    "ip": "73.178.130.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Green attention moment interview star service unit. Inside arrive painting successful. Ago life according job road eight since.",
+        "bio": "Human although defense step. Father service decade however collection.\nWhy second cold evidence very third. Answer lead sense back public agree."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
