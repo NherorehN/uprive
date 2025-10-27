@@ -1,0 +1,25 @@
+{
+    "name": "Javier Reed",
+    "age": 12,
+    "address": {
+        "street": "Charles Creek",
+        "city": "North Caseyport",
+        "state": "West Virginia",
+        "zip": "15883"
+    },
+    "contact": {
+        "phone": "617-340-4820x28203",
+        "servicePhone": "800784272"
+    },
+    "birthday": "2013-13-01",
+    "ip": "96.207.175.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Democratic half choice read.\nBetter exist less. Kid blood mouth reflect be. Sure mother by speak forward.",
+        "bio": "Work available structure. Lawyer may property something record. Close score add movie wind ago."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
