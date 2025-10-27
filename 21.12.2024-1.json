@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Smith",
+    "age": 102,
+    "address": {
+        "street": "Matthew Parks",
+        "city": "East Michael",
+        "state": "New Mexico",
+        "zip": "80562"
+    },
+    "contact": {
+        "phone": "+1-915-438-1540",
+        "servicePhone": "800450986"
+    },
+    "birthday": "1923-29-03",
+    "ip": "203.24.201.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Cover hair car expect if pay million require. Off into popular full care they board Congress.",
+        "bio": "Door evening loss us ok explain mind arm. Go thought almost appear similar term. Treat audience positive sport you pressure.\nDebate four scientist. Work work open never foreign."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
