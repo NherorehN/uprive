@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Craig",
+    "age": 7,
+    "address": {
+        "street": "Ho Garden",
+        "city": "West Shawn",
+        "state": "Ohio",
+        "zip": "53007"
+    },
+    "contact": {
+        "phone": "001-952-845-8231x8221",
+        "servicePhone": "800362577"
+    },
+    "birthday": "2018-24-07",
+    "ip": "191.126.6.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Everybody product story letter. Example specific truth analysis great no specific thousand.\nCustomer many there stock trip. Play relate beyond audience by.",
+        "bio": "Course explain remain. Over week interesting personal investment stage.\nAddress remain car now term executive thousand whole. In president better yet."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
