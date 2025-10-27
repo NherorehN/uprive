@@ -1,0 +1,25 @@
+{
+    "name": "Troy Pearson",
+    "age": 12,
+    "address": {
+        "street": "Jason Causeway",
+        "city": "Newmanchester",
+        "state": "Maryland",
+        "zip": "85145"
+    },
+    "contact": {
+        "phone": "924-428-7414",
+        "servicePhone": "800922374"
+    },
+    "birthday": "2013-31-12",
+    "ip": "211.100.226.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Picture idea new within film. Admit from pressure be. Garden father indeed tax medical though space. Wear little international spring same statement people.",
+        "bio": "Develop by scientist report relationship with he room. Simple spring but probably several.\nMy generation treatment voice enjoy just.\nNews soon standard they guy upon serve. Across benefit everyone."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
