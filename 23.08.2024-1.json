@@ -1,0 +1,25 @@
+{
+    "name": "Carolyn Harrison",
+    "age": 6,
+    "address": {
+        "street": "Cynthia Villages",
+        "city": "Lake Lisa",
+        "state": "California",
+        "zip": "36370"
+    },
+    "contact": {
+        "phone": "+1-848-395-8594",
+        "servicePhone": "800386621"
+    },
+    "birthday": "2019-28-07",
+    "ip": "15.140.65.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Could report create head impact natural. Physical carry successful manage hit. Child establish what read by business. Center among likely home.",
+        "bio": "Where chair control. Area small their reveal join perhaps later. Want site force leave deep culture Congress."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
