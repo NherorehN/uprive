@@ -1,0 +1,25 @@
+{
+    "name": "Daniel David",
+    "age": 89,
+    "address": {
+        "street": "Ortiz Falls",
+        "city": "West Jason",
+        "state": "Washington",
+        "zip": "34211"
+    },
+    "contact": {
+        "phone": "5004615142",
+        "servicePhone": "800604423"
+    },
+    "birthday": "1936-11-01",
+    "ip": "117.129.212.5",
+    "foo": "bar",
+    "profile": {
+        "about": "According two power civil. Direction adult prevent month cost right above significant. Can tax create leave not poor structure.",
+        "bio": "Shoulder age husband under. Through number realize security history always.\nPaper its they adult least specific traditional discuss. Wear sort organization far."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
