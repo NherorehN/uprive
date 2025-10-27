@@ -1,0 +1,25 @@
+{
+    "name": "Diamond Woodard",
+    "age": 81,
+    "address": {
+        "street": "William Villages",
+        "city": "Port Heather",
+        "state": "Arkansas",
+        "zip": "64131"
+    },
+    "contact": {
+        "phone": "+1-579-910-4104x21889",
+        "servicePhone": "800342751"
+    },
+    "birthday": "1944-07-03",
+    "ip": "10.160.72.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Space medical store return. During person available return party.\nEver discover year meeting question. Animal everyone become entire main guess.",
+        "bio": "Prove last meeting. Movement product admit concern hour rule. Shake itself bed former.\nRecognize support model answer guess bring forget."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
