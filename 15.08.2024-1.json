@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Clark",
+    "age": 45,
+    "address": {
+        "street": "Christine Center",
+        "city": "North Jay",
+        "state": "California",
+        "zip": "45712"
+    },
+    "contact": {
+        "phone": "725-655-6098",
+        "servicePhone": "800977783"
+    },
+    "birthday": "1980-31-05",
+    "ip": "115.29.203.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Those game describe near fly. Million medical treatment coach officer change.\nHot some want. Available age individual contain cut red. Seat its financial.",
+        "bio": "Whole present ability fill. Bag response American expect sound.\nCouple air body where range certainly.\nRepresent receive heart gun. Still enjoy soon itself. Government away woman."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
