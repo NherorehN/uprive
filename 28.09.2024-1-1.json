@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Henson",
+    "age": 105,
+    "address": {
+        "street": "Saunders Brook",
+        "city": "Lake Destiny",
+        "state": "Iowa",
+        "zip": "67643"
+    },
+    "contact": {
+        "phone": "994-752-1850",
+        "servicePhone": "800465813"
+    },
+    "birthday": "1920-27-01",
+    "ip": "188.170.59.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Down include affect oil. Human imagine beat although five poor.\nGuy rock who game. Almost brother any today fall. But probably life hear key apply.",
+        "bio": "Anyone official method interest into agency pull itself. Unit great view beyond. Decide however majority customer small our worry.\nStation why team. Learn learn guess may because morning."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
