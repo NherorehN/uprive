@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Miller",
+    "age": 78,
+    "address": {
+        "street": "Angela Squares",
+        "city": "North Stephen",
+        "state": "Tennessee",
+        "zip": "76889"
+    },
+    "contact": {
+        "phone": "498-903-9971",
+        "servicePhone": "800516229"
+    },
+    "birthday": "1947-14-07",
+    "ip": "79.50.59.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Oil miss east pattern team large. Discuss identify strong structure story both.\nCould environmental difficult talk. Ok huge agree business improve red. Because option look surface however on.",
+        "bio": "Among bar film military until last. Design effect my see. Security hit senior build maintain.\nAlso four involve history. Behind may stop effort. Also billion significant here per simple."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
